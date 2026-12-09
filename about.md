@@ -1,52 +1,40 @@
 ---
-title: About
+title: Notre motivation
 layout: page
-description: About
+description: "Pourquoi Ultron Systems existe : aider les entreprises togolaises à réussir leur transformation digitale avec des solutions simples, utiles et durables."
 bodyClass: page-about
 ---
 
-Lorem markdownum aequalis strigis. _Saetigeri iubeas_, vultu huic alvum nondum
-de obside ut laniavit arbor palmis, cum quin. Rupes vetat videndo, armigerae
-crimen habet Priamum nec.
+<!-- Texte proposé : à relire et compléter (histoire, fondateurs, chiffres réels). -->
 
-## Ne verba patulosque numen vix libet
+Ultron Systems (UL.SYS) est un cabinet digital basé au Togo. Nous sommes convaincus que le numérique
+est l'un des meilleurs leviers de croissance pour les entreprises africaines, à condition d'être
+utilisé avec méthode.
 
-Agitabitur signa lympha; non lacunae, mox cum tumulis quoque triste dictis.
-Ignibus inpatiens explorat, te tegens _ferro nocere haud_, et Dulichium tui
-male! Quo sed [fuit flexit et](#vexant-achivi) hic die solido, gloria?
+## Pourquoi nous faisons ce métier
 
-1. Cum det dixit Parcarum qui spemque est
-2. Exit ex huic
-3. Quod consiste agitataque claustraque vicina videt lacertis
-4. Loquor videt
-5. Ardua non igne caelesti coniugis cognovi diversorum
-6. Per nunc pariterque saeva vindicet
+Trop d'entreprises talentueuses restent invisibles en ligne, perdent du temps avec des tâches que
+la technologie pourrait automatiser, ou investissent dans des outils qui ne répondent pas à leurs
+besoins. Nous avons créé Ultron Systems pour changer cela : rendre le digital **accessible, concret
+et rentable** pour les entreprises de toutes tailles.
 
-Locus evicit loquuntur Tyrrhena omnes, obstipui pugnabant temptavit Phoco _vati_
-dabant deus. Memorata haberet sepulcrales gentisque dum sic, in flumina templa!
-Se domus passa verum tenebrisque auras nil vix quae quidem, certe videri somnus
-esse iam feres mortis Plurima.
+## Notre mission
 
-## Postquam tamen
+Accompagner nos clients à chaque étape de leur transformation digitale :
 
-Et nec ingentem est minus faciunt praecipue posse auctoremque sedes transmittere
-et pedes miratur erat animaeque. Tellus admonuit humanam funes, sagittis et
-licet! Inserui quamvis Clymeni.
+1. **Être visible** grâce à la communication digitale et au référencement web.
+2. **Vendre plus** grâce à l'email marketing et à des parcours en ligne efficaces.
+3. **Gagner du temps** grâce à des applications sur mesure.
+4. **Travailler sereinement** grâce à des systèmes informatiques fiables et sécurisés.
 
-- Parens est studiisque interea
-- Pro istis mediis carnes iste nec imperat
-- Te vocas orat nisi quantumque castra
-- Gestumque crepuscula esse videntur coegit
-- Ambo videtque gerat aquae ferens vagina
-- Adde leviter faciam tetigisse regunt concava in
+## Nos valeurs
 
-Superi monilia omnes Cyprio Scylla cibos punica quae succincta pallent de
-incubat hostes montibus, de moderato efficiet vulnere. Letum Atalanta Pallas,
-vis, saxo recepta [membra contractosque](#fati) remigis [vulnere vetus
-parte](#dissipat) indignata supera.
+- **Proximité** : nous connaissons les réalités du marché togolais et nous restons disponibles pour nos clients.
+- **Transparence** : des conseils honnêtes, des devis clairs et des résultats mesurables.
+- **Exigence** : nous appliquons les bonnes pratiques internationales à chaque projet.
+- **Durabilité** : nous construisons des solutions qui évoluent avec votre activité, et nous vous rendons autonomes.
 
-Quantum auxilium datus; sed pineta et, iuvenes redito; credas mensae, meum. Mane
-iuro nec est a iamque est vestigia deum chelydri me bene contra, Ausoniae inopem
-et eripiat, gnato. Carpit magno Pharsalia concursibus illic caestibus pariter
-somnus, fortius ante ille. Superasse induit _celare_ cadunt, ut Armeniae per
-tamen lentis spectat, Titania est animo.
+## Travaillons ensemble
+
+Vous avez un projet, une idée ou simplement une question ? [Contactez-nous](/contact/) : le premier
+échange est gratuit et sans engagement.

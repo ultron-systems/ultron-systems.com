@@ -1,20 +1,29 @@
-baseurl: '/'
+baseurl: ''
+url: 'https://ultron-systems.com'
 permalink: pretty
 title: 'Ultron Systems'
+description: "Ultron Systems (UL.SYS), cabinet digital au Togo : communication digitale, référencement web, développement d'applications et administration systèmes."
+lang: fr
+locale: fr_FR
+logo: /images/icons/icon-512.png # used by jekyll-seo-tag (Organization schema)
 
-logo:
+twitter:
+  username: lkpeto
+  card: summary
+
+theme_logo:
   mobile: "images/logo/logo-mobile.svg"
   mobile_height: "32px"
   mobile_width: "32px"
   desktop: "images/logo/logo.svg"
-  desktop_height: "32px"
-  desktop_width: "120px"
+  desktop_height: "36px"
+  desktop_width: "179px"
 
 collections:
   services:
     output: true
   team:
-    output: true
+    output: false
 
 defaults:
   - scope:
@@ -32,9 +41,17 @@ sass:
   indentWidth: 4
   style: compressed # possible values: nested expanded compact compressed
   precision: 10
+  quiet_deps: true
+  silence_deprecations:
+    - import
+    - slash-div
+    - global-builtin
+    - color-functions
 
 plugins:
   - jekyll-environment-variables
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 exclude:
   - Gemfile
@@ -47,3 +64,7 @@ exclude:
   - LICENSE.md
   - LICENSE
   - README.md
+  - Dockerfile
+  - compose.yaml
+  - stackbit.yaml
+  - netlify.toml

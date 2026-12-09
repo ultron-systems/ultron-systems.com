@@ -1,6 +1,6 @@
 .main-menu-mobile {
   position: fixed;
-  background: $primary;
+  background: $deep;
   top: 0;
   left: 0;
   width: 100%;
@@ -14,7 +14,7 @@
   align-items: center;
   flex-direction: column;
   &.open {
-    opacity: 0.9;
+    opacity: 0.97;
     visibility: visible;
     height: 100%;
     z-index: 20;
@@ -40,6 +40,8 @@
   }
   ul {
     font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
     font-family: $font-family-heading;
     text-align: center;
     list-style: none;

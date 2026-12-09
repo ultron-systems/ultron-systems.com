@@ -1,15 +1,19 @@
 .content {
   a {
     text-decoration: underline;
+    text-decoration-color: $shallows;
+    text-underline-offset: 3px;
   }
   img {
+    border-radius: 12px;
     max-width: 100%;
     height: auto;
     margin-top: 20px;
     margin-bottom: 20px;
   }
   strong {
-    font-width: bold;
+    font-weight: 600;
+    color: $deep;
   }
   em {
     font-style: italic;
@@ -30,7 +34,7 @@
   h2 {
     font-family: $font-family-base;
     font-size: 26px;
-    font-weight: normal;
+    font-weight: 700;
     line-height: 1.4;
     margin-top: 30px;
   }
@@ -38,7 +42,7 @@
     font-family: $font-family-base;
     font-size: 20px;
     line-height: 1.4;
-    font-weight: normal;
+    font-weight: 600;
     margin-top: 30px;
   }
   ul,
@@ -71,13 +75,14 @@
     margin-bottom: 30px;
     th,
     td {
-      padding: 5px;
       vertical-align: top;
-      border-top: 1px solid $white-offset;
+      padding: 10px 8px;
+      border-top: 1px solid $haze;
     }
     thead th {
       vertical-align: bottom;
-      border-bottom: 1px solid $white-offset;
+      color: $deep;
+      border-bottom: 2px solid $haze;
       text-align: left;
       font-weight: bold;
     }
@@ -88,6 +93,8 @@
   blockquote {
     padding: 0 1em;
     color: $steel;
-    border-left: .25em solid $secondary;
+    margin-left: 0;
+    border-left: 3px solid $shallows;
+    font-size: 1.2em;
   }
 }

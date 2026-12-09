@@ -1,25 +1,35 @@
+// The one bold move: the hero sits in calm "lagoon" water,
+// with layered wave lines along its lower edge.
 .intro {
+  position: relative;
+  background-color: $mist;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='90' viewBox='0 0 240 90'%3E%3Cg fill='none' stroke-width='2'%3E%3Cpath d='M0 30 Q30 18 60 30 T120 30 T180 30 T240 30' stroke='%23d3e4e6'/%3E%3Cpath d='M0 52 Q30 40 60 52 T120 52 T180 52 T240 52' stroke='%23b9d9db'/%3E%3Cpath d='M0 74 Q30 62 60 74 T120 74 T180 74 T240 74' stroke='%234fc1b8' stroke-opacity='.55'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: left bottom;
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  padding-top: 60px;
-  padding-bottom: 60px;
+  padding-top: 56px;
+  padding-bottom: 120px;
   overflow: hidden;
   @include media-breakpoint-up(md) {
-    padding-top: 140px;
-    padding-bottom: 140px;
+    padding-top: 130px;
+    padding-bottom: 160px;
+  }
+  .call {
+    background-color: #ffffff;
   }
   h1 {
     color: $black;
-    font-size: 42px;
-    font-weight: bold;
-    line-height: 1.2;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
     @include media-breakpoint-up(md) {
-      width: 80%;
-      font-size: 48px;
+      font-size: 50px;
     }
     @include media-breakpoint-up(lg) {
-      font-size: 50px;
+      font-size: 58px;
     }
   }
   h2 {
@@ -32,8 +42,9 @@
   }
   p {
     font-size: 1.2rem;
-    font-weight: light;
-    line-height: 1.5;
+    font-weight: 400;
+    line-height: 1.6;
+    max-width: 34em;
     color: $steel;
     @include media-breakpoint-up(md) {
       width: 80%;

@@ -6,7 +6,7 @@ main:
 #    url: "/team/"
 #    weight: 3
   - name: "Offres de réductions"
-    url: "/reductions"
+    url: "/reductions/"
     weight: 3
   - name: "Notre motivation"
     url: "/about/"
