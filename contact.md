@@ -1,16 +1,16 @@
 ---
 title: Contact
 layout: contact
-description: Contact
+description: "Contactez Ultron Systems par téléphone ou par email pour discuter de votre projet digital au Togo. Premier échange gratuit et sans engagement."
 ---
 
-Lorem markdownum aequalis strigis. Saetigeri iubeas, vultu huic alvum nondum de obside ut laniavit arbor palmis, cum quin. Rupes vetat videndo, armigerae crimen habet Priamum nec.
+Un projet de communication, d'application ou d'installation informatique ? Écrivez-nous ou appelez-nous :
+nous vous répondons rapidement et le premier échange est gratuit et sans engagement.
 
-| Day       | Opening Hours   |
-| --------- | --------------- |
-| Tuesday   | 8:30am - 5:00pm |
-| Wednesday | 8:30am - 5:00pm |
-| Thursday  | 8:30am - 5:00pm |
-| Friday    | 8:30am - 5:00pm |
-| Saturday  | 10:am - 4:00pm  |
-| Saturday  | Closed          |
+<!-- Horaires proposés : à vérifier avant publication. -->
+
+| Jour              | Horaires        |
+| ----------------- | --------------- |
+| Lundi - Vendredi  | 8h30 - 17h00    |
+| Samedi            | 9h00 - 13h00    |
+| Dimanche          | Fermé           |

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Ultron Systems">
+  <title>Ultron Systems</title>
+  <rect x="0" y="0" width="64" height="64" rx="14.0" fill="#0f2a3d"/>
+  <path d="M21.0 14.0V35.0a11.0 11.0 0 0 0 22.0 0V29.0" fill="none" stroke="#fff" stroke-width="9.0" stroke-linecap="round"/>
+  <circle cx="43.0" cy="17.0" r="5.5" fill="#4fc1b8"/>
+</svg>

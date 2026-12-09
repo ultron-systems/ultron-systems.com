@@ -8,8 +8,6 @@ _site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata
-Gemfile.lock
-**/Gemfile.lock
 
 # Temporary files
 tmp
@@ -20,3 +18,6 @@ Thumbs.db
 .Spotlight-V100
 .Trashes
 .idea
+
+# Local docker compose settings
+.env
